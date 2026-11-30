@@ -11436,3 +11436,8 @@
 2026-11-30T20:12:01Z settled 1 markets
 2026-11-30T20:13:01Z stats {"polls": 21306, "takes": 1828, "maker_fills": 148, "no_cash": 666, "fast_reads": 2983, "fast_books": 24168} resting=673
 2026-11-30T20:13:47Z final settle 1; stats {"polls": 21412, "takes": 1829, "maker_fills": 149, "no_cash": 669, "fast_reads": 2999, "fast_books": 24263}
+2026-11-30T20:18:34Z dropped 674 resting orders from the previous run
+2026-11-30T20:19:07Z stats {"polls": 24, "takes": 0, "maker_fills": 0, "no_cash": 1} resting=104
+2026-11-30T20:21:24Z stats {"polls": 303, "takes": 3, "maker_fills": 3, "no_cash": 15, "fast_reads": 5, "fast_books": 10} resting=449
+2026-11-30T20:24:10Z stats {"polls": 527, "takes": 4, "maker_fills": 8, "no_cash": 15, "fast_reads": 37, "fast_books": 178} resting=598
+2026-11-30T20:26:12Z final settle 1; stats {"polls": 906, "takes": 13, "maker_fills": 10, "no_cash": 21, "fast_reads": 92, "fast_books": 508}
