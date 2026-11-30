@@ -10960,3 +10960,71 @@
 2026-11-30T06:10:57Z discovered 434 markets, 360 linked, 25 linked and live
 2026-11-30T06:12:29Z stats {"polls": 34793, "takes": 1285, "maker_fills": 125, "no_cash": 2220, "fast_reads": 4521, "fast_books": 7009} resting=463
 2026-11-30T06:13:43Z final settle 1; stats {"polls": 35133, "takes": 1301, "maker_fills": 125, "no_cash": 2236, "fast_reads": 4560, "fast_books": 7048}
+2026-11-30T06:18:42Z dropped 456 resting orders from the previous run
+2026-11-30T06:19:13Z stats {"polls": 23, "takes": 0, "maker_fills": 0, "no_cash": 1} resting=75
+2026-11-30T06:22:14Z stats {"polls": 186, "takes": 0, "maker_fills": 1, "no_cash": 7, "fast_reads": 3, "fast_books": 3} resting=417
+2026-11-30T06:24:04Z stats {"polls": 255, "takes": 15, "maker_fills": 1, "no_cash": 7, "fast_reads": 13, "fast_books": 31} resting=422
+2026-11-30T06:25:06Z discovered 433 markets, 370 linked, 19 linked and live
+2026-11-30T06:26:13Z stats {"polls": 794, "takes": 22, "maker_fills": 4, "no_cash": 15, "fast_reads": 91, "fast_books": 265} resting=450
+2026-11-30T06:28:19Z stats {"polls": 1418, "takes": 35, "maker_fills": 6, "no_cash": 29, "fast_reads": 181, "fast_books": 495} resting=451
+2026-11-30T06:30:25Z stats {"polls": 1987, "takes": 52, "maker_fills": 6, "no_cash": 44, "fast_reads": 263, "fast_books": 696} resting=450
+2026-11-30T06:32:33Z stats {"polls": 2619, "takes": 66, "maker_fills": 8, "no_cash": 55, "fast_reads": 353, "fast_books": 951} resting=448
+2026-11-30T06:34:35Z stats {"polls": 3211, "takes": 78, "maker_fills": 8, "no_cash": 73, "fast_reads": 437, "fast_books": 1203} resting=447
+2026-11-30T06:36:37Z stats {"polls": 3767, "takes": 90, "maker_fills": 10, "no_cash": 90, "fast_reads": 520, "fast_books": 1492} resting=446
+2026-11-30T06:38:39Z stats {"polls": 4291, "takes": 112, "maker_fills": 10, "no_cash": 108, "fast_reads": 602, "fast_books": 1820} resting=446
+2026-11-30T06:40:42Z stats {"polls": 4639, "takes": 128, "maker_fills": 15, "no_cash": 117, "fast_reads": 656, "fast_books": 2036} resting=447
+2026-11-30T06:42:48Z stats {"polls": 5163, "takes": 128, "maker_fills": 23, "no_cash": 135, "fast_reads": 736, "fast_books": 2356} resting=446
+2026-11-30T06:43:53Z discovered 435 markets, 372 linked, 20 linked and live
+2026-11-30T06:44:52Z stats {"polls": 5687, "takes": 134, "maker_fills": 26, "no_cash": 150, "fast_reads": 817, "fast_books": 2680} resting=438
+2026-11-30T06:46:54Z stats {"polls": 6247, "takes": 134, "maker_fills": 26, "no_cash": 168, "fast_reads": 900, "fast_books": 2966} resting=440
+2026-11-30T06:49:00Z stats {"polls": 6847, "takes": 139, "maker_fills": 27, "no_cash": 189, "fast_reads": 986, "fast_books": 3241} resting=443
+2026-11-30T06:49:22Z settled 2 markets
+2026-11-30T06:51:07Z stats {"polls": 7331, "takes": 145, "maker_fills": 31, "no_cash": 200, "fast_reads": 1061, "fast_books": 3527} resting=452
+2026-11-30T06:53:15Z stats {"polls": 7871, "takes": 150, "maker_fills": 33, "no_cash": 215, "fast_reads": 1144, "fast_books": 3859} resting=451
+2026-11-30T06:55:15Z stats {"polls": 8377, "takes": 224, "maker_fills": 35, "no_cash": 233, "fast_reads": 1221, "fast_books": 4167} resting=443
+2026-11-30T06:57:24Z stats {"polls": 8929, "takes": 237, "maker_fills": 37, "no_cash": 256, "fast_reads": 1305, "fast_books": 4503} resting=445
+2026-11-30T06:59:51Z stats {"polls": 9481, "takes": 263, "maker_fills": 42, "no_cash": 280, "fast_reads": 1389, "fast_books": 4830} resting=450
+2026-11-30T07:01:50Z stats {"polls": 9948, "takes": 306, "maker_fills": 45, "no_cash": 301, "fast_reads": 1456, "fast_books": 5031} resting=444
+2026-11-30T07:03:53Z stats {"polls": 10597, "takes": 322, "maker_fills": 45, "no_cash": 330, "fast_reads": 1544, "fast_books": 5229} resting=444
+2026-11-30T07:04:04Z discovered 434 markets, 372 linked, 37 linked and live
+2026-11-30T07:06:00Z stats {"polls": 11291, "takes": 355, "maker_fills": 47, "no_cash": 362, "fast_reads": 1637, "fast_books": 5408} resting=438
+2026-11-30T07:08:03Z stats {"polls": 11942, "takes": 394, "maker_fills": 47, "no_cash": 394, "fast_reads": 1730, "fast_books": 5597} resting=447
+2026-11-30T07:10:06Z stats {"polls": 12601, "takes": 467, "maker_fills": 48, "no_cash": 442, "fast_reads": 1804, "fast_books": 5673} resting=445
+2026-11-30T07:12:13Z stats {"polls": 13295, "takes": 480, "maker_fills": 49, "no_cash": 483, "fast_reads": 1895, "fast_books": 5844} resting=442
+2026-11-30T07:14:17Z stats {"polls": 13900, "takes": 501, "maker_fills": 51, "no_cash": 511, "fast_reads": 1983, "fast_books": 6104} resting=439
+2026-11-30T07:16:26Z stats {"polls": 14595, "takes": 538, "maker_fills": 52, "no_cash": 556, "fast_reads": 2077, "fast_books": 6278} resting=439
+2026-11-30T07:18:30Z stats {"polls": 15286, "takes": 554, "maker_fills": 53, "no_cash": 575, "fast_reads": 2169, "fast_books": 6454} resting=437
+2026-11-30T07:20:42Z stats {"polls": 15832, "takes": 570, "maker_fills": 54, "no_cash": 585, "fast_reads": 2225, "fast_books": 6509} resting=441
+2026-11-30T07:22:47Z stats {"polls": 16575, "takes": 580, "maker_fills": 54, "no_cash": 615, "fast_reads": 2305, "fast_books": 6509} resting=438
+2026-11-30T07:23:35Z discovered 434 markets, 373 linked, 34 linked and live
+2026-11-30T07:24:52Z stats {"polls": 17316, "takes": 628, "maker_fills": 54, "no_cash": 644, "fast_reads": 2395, "fast_books": 6550} resting=443
+2026-11-30T07:26:56Z stats {"polls": 18052, "takes": 644, "maker_fills": 58, "no_cash": 674, "fast_reads": 2481, "fast_books": 6608} resting=443
+2026-11-30T07:29:00Z stats {"polls": 18748, "takes": 685, "maker_fills": 58, "no_cash": 693, "fast_reads": 2576, "fast_books": 6791} resting=447
+2026-11-30T07:29:42Z settled 1 markets
+2026-11-30T07:31:12Z stats {"polls": 19388, "takes": 705, "maker_fills": 59, "no_cash": 729, "fast_reads": 2664, "fast_books": 6958} resting=445
+2026-11-30T07:33:14Z stats {"polls": 20071, "takes": 722, "maker_fills": 59, "no_cash": 762, "fast_reads": 2754, "fast_books": 7123} resting=441
+2026-11-30T07:35:21Z stats {"polls": 20770, "takes": 758, "maker_fills": 59, "no_cash": 799, "fast_reads": 2849, "fast_books": 7299} resting=442
+2026-11-30T07:37:23Z stats {"polls": 21484, "takes": 814, "maker_fills": 60, "no_cash": 836, "fast_reads": 2937, "fast_books": 7412} resting=437
+2026-11-30T07:39:44Z settled 2 markets
+2026-11-30T07:39:53Z stats {"polls": 22238, "takes": 863, "maker_fills": 60, "no_cash": 876, "fast_reads": 3019, "fast_books": 7422} resting=440
+2026-11-30T07:41:49Z stats {"polls": 22870, "takes": 892, "maker_fills": 63, "no_cash": 911, "fast_reads": 3091, "fast_books": 7422} resting=454
+2026-11-30T07:43:07Z discovered 438 markets, 374 linked, 36 linked and live
+2026-11-30T07:43:50Z stats {"polls": 23587, "takes": 936, "maker_fills": 66, "no_cash": 959, "fast_reads": 3176, "fast_books": 7502} resting=448
+2026-11-30T07:45:56Z stats {"polls": 24287, "takes": 972, "maker_fills": 66, "no_cash": 993, "fast_reads": 3263, "fast_books": 7656} resting=452
+2026-11-30T07:47:57Z stats {"polls": 24927, "takes": 998, "maker_fills": 68, "no_cash": 1009, "fast_reads": 3351, "fast_books": 7869} resting=453
+2026-11-30T07:50:14Z stats {"polls": 25563, "takes": 1021, "maker_fills": 70, "no_cash": 1040, "fast_reads": 3437, "fast_books": 8084} resting=448
+2026-11-30T07:52:18Z stats {"polls": 26207, "takes": 1032, "maker_fills": 70, "no_cash": 1069, "fast_reads": 3525, "fast_books": 8311} resting=449
+2026-11-30T07:54:25Z stats {"polls": 26977, "takes": 1034, "maker_fills": 72, "no_cash": 1096, "fast_reads": 3613, "fast_books": 8399} resting=447
+2026-11-30T07:56:30Z stats {"polls": 27713, "takes": 1037, "maker_fills": 72, "no_cash": 1132, "fast_reads": 3705, "fast_books": 8522} resting=446
+2026-11-30T07:58:47Z stats {"polls": 28442, "takes": 1044, "maker_fills": 75, "no_cash": 1167, "fast_reads": 3793, "fast_books": 8625} resting=444
+2026-11-30T07:59:57Z settled 2 markets
+2026-11-30T08:01:05Z stats {"polls": 29072, "takes": 1052, "maker_fills": 78, "no_cash": 1193, "fast_reads": 3879, "fast_books": 8809} resting=438
+2026-11-30T08:03:17Z stats {"polls": 29776, "takes": 1083, "maker_fills": 79, "no_cash": 1221, "fast_reads": 3975, "fast_books": 9054} resting=432
+2026-11-30T08:03:18Z discovered 433 markets, 370 linked, 64 linked and live
+2026-11-30T08:05:17Z stats {"polls": 30392, "takes": 1089, "maker_fills": 80, "no_cash": 1250, "fast_reads": 4059, "fast_books": 9306} resting=436
+2026-11-30T08:07:28Z stats {"polls": 31008, "takes": 1093, "maker_fills": 83, "no_cash": 1272, "fast_reads": 4143, "fast_books": 9637} resting=429
+2026-11-30T08:09:30Z stats {"polls": 31624, "takes": 1143, "maker_fills": 84, "no_cash": 1303, "fast_reads": 4227, "fast_books": 9909} resting=436
+2026-11-30T08:10:16Z settled 2 markets
+2026-11-30T08:11:33Z stats {"polls": 32152, "takes": 1222, "maker_fills": 84, "no_cash": 1318, "fast_reads": 4299, "fast_books": 10170} resting=431
+2026-11-30T08:13:47Z stats {"polls": 32768, "takes": 1272, "maker_fills": 84, "no_cash": 1356, "fast_reads": 4383, "fast_books": 10556} resting=438
+2026-11-30T08:14:10Z final settle 1; stats {"polls": 32768, "takes": 1272, "maker_fills": 84, "no_cash": 1356, "fast_reads": 4384, "fast_books": 10560}
